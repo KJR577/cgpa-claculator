@@ -1,0 +1,77 @@
+@media only screen and (max-width: 750px)
+ {
+ html{
+        width:5cm;
+        height: 15cm;
+        border: 0px;
+        margin: 0px;
+    }
+body{
+        width: 10cm;
+        height: 20cm;
+        background-image: url(dbbg.gif);
+        background-repeat: no-repeat;
+        background-size: 45cm;
+    }
+h2{
+        font-size: 0.8cm;
+        color: white;
+    }
+table{
+        width: 8cm;
+        height:auto;
+        color: lightsalmon;
+        font-size: 0.5cm;
+        position: center;
+    }
+th{
+        font-size: 0.4cm;
+        color:aliceblue
+    }
+div{
+        width:9cm;
+        padding: 1cm;
+        height:auto;
+        background-color:rgba(25,25,25,0.2);
+        backdrop-filter: blur(3px);
+        -webkit-backdrop-filter: blur(3px);
+    }
+}
+@media only screen and (min-width: 751px)
+{
+    html{
+        width:20cm;
+        height: 12cm;
+        border: 0px;
+        margin: 0px;
+    }
+    body{
+        width: 35cm;
+        height: 10cm;
+        background-image: url(dbbg.gif);
+        background-repeat: no-repeat;
+        background-size: 40cm;
+    }
+    h2{
+        font-size: 2cm;
+        color: white;
+    }
+    table{
+        width: 14cm;
+        height:auto;
+        color: lightsalmon;
+        font-size: 0.8cm;
+    }
+    th{
+        font-size: 1.2cm;
+        color:aliceblue
+    }
+    div{
+        width:18cm;
+        padding: 1cm;
+        height:auto;
+        background-color:rgba(25,25,25,0.2);
+        backdrop-filter: blur(3px);
+        -webkit-backdrop-filter: blur(3px);
+    }
+}

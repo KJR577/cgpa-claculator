@@ -1,0 +1,180 @@
+@media only screen and (max-width: 767px) {
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100vh;
+    width: 100vw;
+}
+
+body{
+    background-size: cover;
+    background-image: url(loginmbg.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;   
+}
+div{
+    width: 7cm;
+    height: 8cm;
+    padding: 10px;
+    background-color: rgba(25, 25, 25, 0.2);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    border-radius: 20px;
+    border: 1px ridge azure;
+    text-align: center;
+}
+h1{
+    font-size: 30px;
+    color: azure;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+#dno, #name{
+    width: 100%;
+    height: 42px;
+    font-size: 14px;
+    border-radius: 8px;
+    margin-top: 15px;
+    padding-left: 10px;
+}
+button{
+    margin-top: 20px;
+    width: 50%;
+    height: 32px;
+    color: white;
+    font-size: 14px;
+    font-style: oblique;
+    background-color: blue;
+    border-radius: 8px;
+    border: none;
+}
+button:hover{
+    background-color: blueviolet;
+    color: black;
+}
+input:hover{
+    background-color: black;
+    color: aliceblue;
+}
+#add{
+     margin-top: 20px;
+    width: 35%;
+    height: 32px;
+    color: white;
+    font-size: 14px;
+    font-style: oblique;
+    background-color: blue;
+    border-radius: 8px;
+    border: none;
+    position: absolute;
+}
+input{
+	width: 3cm;
+	height: 0.8cm;
+	border-radius:1cm;
+	background-color: rgba(25, 25, 25, 0.2);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	font-size: 0.4cm;
+	color: white;
+}
+input:hover{
+	background-color: black;
+	color: white;
+}
+}
+@media only screen and (min-width:780px)
+{
+html{
+    width: auto;
+    height:auto;
+}
+body{
+    margin-top: 2.5cm;
+    width:100vw;
+    height: 7cm;
+    background-size: 38cm;
+    background-image: url(indexdg.gif);
+    background-repeat: no-repeat;
+    
+}
+h1{
+    font-size: 1.3cm;
+    color: azure;
+    font-style: italic;
+}
+#dno{
+    width: 7cm;
+    height: 0.8cm;
+    font-size: 0.5cm;
+    border-radius: 0.3cm;
+
+}
+#name{
+    margin-top: 1.2cm;
+    width: 7cm;
+    height: 0.8cm;
+    font-size: 0.5cm;
+    border-radius: 0.3cm;
+}
+button{
+    margin-top: 1.5cm;
+    width: 4cm;
+    height: 1cm;
+    color: white;
+    font-size: 0.6cm;
+    font-style: oblique;
+    background-color: blue;
+    border-radius: 0.5cm;
+}
+button:hover{
+    background-color: blueviolet;
+    color: black;
+}
+div{
+    width:13cm;
+    height: 12cm;
+     background-color: rgba(25, 25, 25, 0.2);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+    border-radius: 1cm;
+    border-color: rgb(198, 206, 197);
+    border-width: 0.1cm;
+    border-style: ridge;
+    overflow: hidden;
+}
+#add{
+    width: 4cm;
+    height: 1cm;
+    position:absolute;
+    padding-bottom: 0.4cm;
+    border-radius: 0.5cm;
+    align-content: end;
+}
+input{
+	width: 3cm;
+	height: 0.8cm;
+	border-radius:1cm;
+	background-color: rgba(25, 25, 25, 0.2);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	font-size: 0.4cm;
+	color: white;
+}
+input:hover{
+	background-color: white;
+	color: rgb(15, 12, 12);
+}
+input::placeholder{
+    color: black;
+}
+}

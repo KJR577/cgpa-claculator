@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Data</title>
+<link rel="stylesheet" href="dbstyle.css">
+</head>
+<center>
+<body>
+<h2>USER  DETAILS</h2>
+<div>
+<table border="1">
+<thead>
+<tr>
+<th>ID</th>
+<th>DNO</th>
+<th>NAME</th>
+<th>SGPA</th>
+<th>CGPA</th>
+</tr>
+</thead>
+<tbody id="tableData"></tbody>
+</table>
+</div>
+    </center>
+<script>
+function loadData() {
+    fetch("fetch.php")
+    .then(response => response.json())
+    .then(data => {
+
+        let output = "";
+
+        data.forEach(cgpa=> {
+            output += `
+            <tr>
+                <td>${cgpa.id}</td>
+                <td>${cgpa.dno}</td>
+                <td>${cgpa.name}</td>
+                <td>${cgpa.sgpa}</td>
+                <td>${cgpa.cgpa}</td>
+            </tr>
+            `;
+        });
+        document.getElementById("tableData").innerHTML = output;
+    });
+}
+loadData();
+setInterval(loadData, 5000);
+</script>
+</body>
+</html>

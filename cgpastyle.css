@@ -1,0 +1,318 @@
+@media only screen and (max-width: 750px){
+*{
+    overflow: hidden;
+}
+html{
+    width: 17cm;
+    height: 35cm;
+    background-color: rgb(29, 55, 90);
+}
+body{
+    margin:0;
+    padding: 0;
+}
+.divback{
+    height: 35cm;
+    width:17cm;
+    background-image: url(loginmbg.gif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+#header{
+    font-style: italic;
+    font-size: 24px;
+    text-align: center;
+    animation: changec 2s infinite alternate;
+}
+@keyframes changec{
+	from{
+		color:aliceblue;
+	}
+	to{
+		color:cornsilk;
+	}
+}
+#sgpah, #cgpah{
+    font-style: italic;
+    font-size: 20px;
+    text-align: center;
+    animation: changeco 2s infinite linear;
+    margin-top: 10px;
+}
+@keyframes changeco{
+	0%{
+		color: rgb(164, 3, 233);
+	}
+	25%{
+		color: rgb(20, 22, 20);
+	}
+	50%{
+		color: red;
+	}
+	75%{
+		color: rgb(48, 238, 10);
+	}
+	100%{
+		color: rgb(216, 18, 18);
+	}
+}
+#div2{
+    width: 16cm;
+    padding: 15px;
+    font-size: 14px;
+    color: lightgoldenrodyellow;
+    background-color: rgba(25, 25, 25, 0.2);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-radius: 20px;
+    margin-top: 20px;
+}
+#table1{
+    width: 100%;
+    font-size: 0.5cm;
+    color:goldenrod;
+}
+table{
+    width: 100%;
+    font-size: 14px;
+    text-align: center;
+    color: cornsilk;
+}
+#head{
+    font-size: 0.6cm;
+    color:lightblue;
+}
+#table2bg{
+    width: 13cm;
+    height:11cm;
+    font-size: 14px;
+    background-color: rgba(25, 25, 25, 0.2);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-radius: 20px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+#headt2{
+    font-size: 0.5cm;
+    color: lightblue;
+}
+#table2{
+    font-size:0.3cm;
+    color: goldenrod;
+}
+input{
+    width: 100%;
+    height: 35px;
+    border-radius: 20px;
+    background-color: rgba(25, 25, 25, 0.2);
+    font-size: 14px;
+    color: white;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+button{
+    width: 4cm;
+    height: 1cm;
+    background-color: blue;
+    color: white;
+    font-size: 14px;
+    font-style: italic;
+    border-radius: 20px;
+    margin-top: 12px;
+    border: none;
+}
+button:hover{
+    background-color: darkviolet;
+    box-shadow: 3px 3px 12px darkviolet;
+}
+#result1, #result2{
+    color: white;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 10px;
+    text-align: center;
+}
+p{
+    font-size: 14px;
+    color: rgb(133, 129, 129);
+    font-style: italic;
+    text-align: center;
+    margin-top: 10px;
+}
+#reg{
+    font-size: 0.5cm;
+    color: red;
+}
+#dno{
+    width: 7cm;
+    height:1cm;
+}
+#submit{
+    margin-top: 1cm;
+}
+}
+@media only screen and (min-width:780px){
+html{
+	width:100vw;
+	height:100vh;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+	.divback{
+		background-image: url(cgpabg.gif);
+		background-repeat: no-repeat;
+		background-size: auto;
+		background-attachment: fixed;
+	}
+#header{
+	font-style: italic;
+	font-size: 2cm;
+	animation-name: changec;
+	animation-duration: 2s;
+	animation-iteration-count: infinite;
+	transition-property: all;
+	transition-timing-function: ease;
+	transition-duration: 4s;
+}
+@keyframes changec{
+	from{
+		color:aliceblue;
+	}
+	to{
+		color:cornsilk;
+	}
+}
+#sgpah,#cgpah{
+	font-style: italic;
+	animation: changeco 2s infinite linear;
+	transition-property: all;
+	transition-timing-function: ease-in;
+	transition-duration: 4s;
+	font-size: 1.2cm;
+	
+}
+@keyframes changeco{
+	0%{
+		color: rgb(164, 3, 233);
+	}
+	25%{
+		color: rgb(20, 22, 20);
+	}
+	50%{
+		color: red;
+	}
+	75%{
+		color: rgb(48, 238, 10);
+	}
+	100%{
+		color: rgb(216, 18, 18);
+	}
+}
+#div2{
+	width: 30cm;
+	height: 17cm;
+	padding-top: 1cm;
+	font-size: 0.5cm;
+  color: lightgoldenrodyellow;
+  background-color: rgba(25, 25, 25, 0.2);
+  backdrop-filter: blur(0.5cm);
+  -webkit-backdrop-filter: blur(0.5cm);
+  position: center;
+  border-radius: 1cm;
+}
+#table1{
+	width:28cm;
+	height:13cm;
+	font-size: 0.6cm;
+	text-align: center;
+	color: goldenrod;
+}
+#head{
+	height: 0.6cm;
+	width: 0.8cm;
+	color: lightskyblue;
+	font-size: 1cm;
+}
+button:hover{
+	background-color: darkviolet;
+	box-shadow: 0.2cm 0.2cm 0.8cm darkviolet;
+}
+#table2bg{
+  width:15cm;
+  height: 12cm;
+  position:center;
+  font-size: 0.5cm;
+  color: lightgoldenrodyellow;
+  background-color: rgba(25, 25, 25, 0.2);
+  backdrop-filter: blur(0.5cm);
+  -webkit-backdrop-filter: blur(0.5cm);
+  position: center;
+  border-radius: 1cm;
+}
+#headt2{
+	color:lightskyblue;
+	font-size: 0.7cm;
+}
+#table2{
+	width:10cm;
+	height: 7cm;
+	font-size: 1cm;
+	text-align: center;
+	color: goldenrod;
+	font-size: 0.5cm;
+}
+input{
+	width: 3cm;
+	height: 0.8cm;
+	border-radius:1cm;
+	background-color: rgba(25, 25, 25, 0.2);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	font-size: 0.4cm;
+	color: white;
+}
+p{
+	font-size: 0.4cm;
+	color: rgb(133, 129, 129);
+	font-style: italic;
+}
+input:hover{
+	background-color: black;
+	color: white;
+}
+button{
+	width: 5cm;
+	height: 1cm;
+	padding-top: cm;
+	background-color: blue;
+	color: white;
+	font-size: 0.5cm;
+	border-radius: 1cm;
+}
+#result1,#result2{
+	color: ghostwhite;
+	font-size: 0.8cm;
+	font-style: italic;
+}
+#reg{
+    font-size: 1.2cm;
+    color: red;
+}
+#dno{
+    width:9cm;
+    height: 1.5cm;
+    margin-top: 0cm;
+    font-size: 0.8cm;
+}
+#submit{
+    margin-top: 1cm;
+}
+}
